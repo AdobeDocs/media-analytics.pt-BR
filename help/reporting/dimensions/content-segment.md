@@ -17,10 +17,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # Segmento de conteúdo
@@ -44,4 +44,4 @@ O segmento de conteúdo é calculado pelo back-end de mídia a partir dos valore
 
 ## Itens de dimensão
 
-Cada item é um intervalo de cadeia de caracteres que abrange os valores do indicador de reprodução vistos durante uma sessão (por exemplo, `[0-5]`, `[5-10]`, `[10-15]`). A granularidade é fixa em cinco minutos.
+Cada item é um intervalo de string cujos limites são os valores mínimo e máximo do indicador de reprodução vistos durante a sessão de reprodução.
